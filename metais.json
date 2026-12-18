@@ -1,7 +1,7 @@
 {
   "unidade": "EUR/g",
   "fonte": "gold-api.com (spot, USD por onça troy) convertido pelo EUR/USD de cada registro: fx \"momento\" = cotação do momento (AwesomeAPI); fx \"bce\" = taxa de referência do BCE do dia (Frankfurter)",
-  "atualizado": "2026-12-17T01:54:41Z",
+  "atualizado": "2026-12-18T00:58:08Z",
   "dias": [
     {"d": "2026-11-10", "pd": 30.33, "pt": 44.73, "au": 115.98, "eurusd": 1.1214, "fx": "bce"},
     {"d": "2026-11-11", "pd": 30.6, "pt": 44.67, "au": 115.25, "eurusd": 1.1127, "fx": "bce"},
@@ -26,6 +26,7 @@
     {"d": "2026-12-11", "pd": 27.05, "pt": 39.08, "au": 110.63, "eurusd": 1.0855, "fx": "bce"},
     {"d": "2026-12-12", "pd": 27.1, "pt": 38.93, "au": 110.88, "eurusd": 1.082, "fx": "bce"},
     {"d": "2026-12-15", "pd": 26.75, "pt": 39.2, "au": 110.43, "eurusd": 1.0733, "fx": "bce"},
-    {"d": "2026-12-16", "pd": 26.53, "pt": 38.96, "au": 110.12, "eurusd": 1.0704, "fx": "bce"}
+    {"d": "2026-12-16", "pd": 26.53, "pt": 38.96, "au": 110.12, "eurusd": 1.0704, "fx": "bce"},
+    {"d": "2026-12-17", "pd": 27.6, "pt": 39.81, "au": 111.01, "eurusd": 1.0711, "fx": "bce"}
   ]
 }
